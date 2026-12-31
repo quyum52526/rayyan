@@ -23,7 +23,8 @@ export default function ProductGallery({ productName, frontImage, detailImage, v
   const { t } = useLanguage();
   const assets: GalleryAsset[] = [
     { type: "image", src: frontImage, alt: `${productName} ${t.gallery.package}`, label: t.gallery.package },
-    { type: "image", src: detailImage, alt: `${productName} ${t.gallery.ingredients}`, label: t.gallery.ingredients },
+    // Many products have a single photo stored in both fields; showing it twice helps nobody.
+    ...(detailImage !== frontImage ? [{ type: "image" as const, src: detailImage, alt: `${productName} ${t.gallery.ingredients}`, label: t.gallery.ingredients }] : []),
     ...(videoSrc?.trim() ? [{ type: "video" as const, src: videoSrc.trim(), alt: `${productName} ${t.gallery.video}`, label: t.gallery.video }] : []),
   ];
   const [activeIndex, setActiveIndex] = useState(0);

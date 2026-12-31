@@ -3,6 +3,7 @@
 import { ArrowLeft, Edit3, LayoutDashboard, Package, Plus, Save, ShoppingBag, Star, Trash2, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { PRODUCT_IMAGE_PLACEHOLDER } from "@/lib/imageFallback";
 import { CATEGORIES, DEFAULT_CATEGORY_SLUG, isHotDealsValue } from "@/lib/categories";
 import { isHotDeal, type Product, type ProductVariant } from "@/lib/products";
 import { useStore, type OrderStatus } from "@/lib/store";
@@ -118,7 +119,7 @@ export default function AdminPage() {
   const saveProduct = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setSaveNotice("");
-    const product: Product = { id: editing?.id || Date.now(), slug: (form.name || form.bn).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "") || `rayyan-${Date.now()}`, sku: form.sku || `RY-${Date.now().toString().slice(-4)}`, name: form.name, bn: form.bn, category: form.category, hotDeal: form.hotDeal, price: Number(form.price), oldPrice: Number(form.oldPrice || form.price), stock: Number(form.stock), rating: editing?.rating || 5, reviews: editing?.reviews || 0, image: form.image || "/images/products/dry-food-and-nuts/coming-soon.png", image2: form.image2 || form.image, video: form.video, description: form.description || undefined, nutrition: form.nutrition || undefined, storageInstructions: form.storageInstructions || undefined, weight: form.weight.trim() || undefined, variants: variantsFromRows(form.variants) };
+    const product: Product = { id: editing?.id || Date.now(), slug: (form.name || form.bn).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "") || `rayyan-${Date.now()}`, sku: form.sku || `RY-${Date.now().toString().slice(-4)}`, name: form.name, bn: form.bn, category: form.category, hotDeal: form.hotDeal, price: Number(form.price), oldPrice: Number(form.oldPrice || form.price), stock: Number(form.stock), rating: editing?.rating || 5, reviews: editing?.reviews || 0, image: form.image || PRODUCT_IMAGE_PLACEHOLDER, image2: form.image2 || form.image, video: form.video, description: form.description || undefined, nutrition: form.nutrition || undefined, storageInstructions: form.storageInstructions || undefined, weight: form.weight.trim() || undefined, variants: variantsFromRows(form.variants) };
     try {
       const saveMode = editing ? await updateProduct(product) : await addProduct(product);
       setSaveNotice(saveMode === "local" ? "API সংরক্ষণ ব্যর্থ হয়েছে, তাই পণ্যটি এই ব্রাউজারে সংরক্ষণ করা হয়েছে।" : "পণ্যটি সফলভাবে সংরক্ষণ করা হয়েছে।");

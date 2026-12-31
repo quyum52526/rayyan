@@ -16,13 +16,13 @@ type Layer = {
 // Stand-up pouch pairs at the back, one pair in the middle, the big jars in front. Every canvas stays inside
 // 0–100% of the stage width, so the scene never pushes the page wider on small screens.
 const layers: Layer[] = [
-  { src: "/rayyan-products/5.png", x: 0, width: 46, floor: 30, bottom: 0.883, row: "back" },
-  { src: "/rayyan-products/6.png", x: 27, width: 46, floor: 32, bottom: 0.882, row: "back" },
-  { src: "/rayyan-products/8.png", x: 54, width: 46, floor: 30, bottom: 0.855, row: "back" },
-  { src: "/rayyan-products/7.png", x: 17, width: 40, floor: 12, bottom: 0.875, row: "mid" },
-  { src: "/rayyan-products/1.png", x: 0, width: 34, floor: 2, bottom: 0.951, row: "front" },
-  { src: "/rayyan-products/2.png", x: 41, width: 34, floor: 3, bottom: 0.934, row: "front" },
-  { src: "/rayyan-products/4.png", x: 62, width: 34, floor: 1, bottom: 0.95, row: "front" },
+  { src: "/story/coriander-powder.webp", x: 9, width: 25, floor: 40, bottom: 1, row: "back" },
+  { src: "/story/shahi-mezbani-masala.webp", x: 37.5, width: 25, floor: 42, bottom: 1, row: "back" },
+  { src: "/story/green-chili-powder.webp", x: 66, width: 25, floor: 40, bottom: 1, row: "back" },
+  { src: "/story/turmeric-powder.webp", x: 22, width: 28, floor: 13, bottom: 1, row: "mid" },
+  { src: "/story/garlic-powder.webp", x: 50, width: 28, floor: 13, bottom: 1, row: "mid" },
+  { src: "/story/chili-powder.webp", x: 1, width: 29, floor: 2, bottom: 1, row: "front" },
+  { src: "/story/ginger-powder.webp", x: 70, width: 29, floor: 2, bottom: 1, row: "front" },
 ];
 
 type StoryCollageProps = { label: string; badgeNumber: string; badgeText: string };
@@ -39,7 +39,7 @@ export default function StoryCollage({ label, badgeNumber, badgeText }: StoryCol
             style={{ "--x": `${layer.x}%`, "--w": `${layer.width}%`, "--floor": `${layer.floor}%`, "--b": layer.bottom } as CSSProperties}
             key={layer.src}
           >
-            <Image src={layer.src} width={1080} height={1080} alt="" sizes="(max-width: 620px) 46vw, 260px" />
+            <Image src={layer.src} width={408} height={548} alt="" sizes="(max-width: 620px) 46vw, 260px" />
           </span>
         ))}
       </div>

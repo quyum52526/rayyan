@@ -6,12 +6,12 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { formatNumber, formatPrice, useLanguage } from "@/context/LanguageContext";
 import { categoryHref, categoryLabel, type CategorySlug } from "@/lib/categories";
-import type { Product } from "@/lib/products";
+import { getProductAvailability, type Product } from "@/lib/products";
 
 type HeroImage = { src: string; width: number; height: number };
 
 /**
- * Positional match to t.hero.slides — one slide per storefront category, in CATEGORY_SLUGS order.
+ * Positional match to t.hero.slides — one slide per featured category.
  * `images` is [main, left, right] exactly as the design layers them; `thumb` is null on the slides
  * the design shows as a glyph tile instead of a product cut-out.
  * `fallback` carries the design's own numbers, used only while a category has no products yet.
@@ -26,44 +26,47 @@ type HeroSlideMeta = {
   fallback: { price: number; oldPrice: number; rating: number; reviews: number; count: number };
 };
 
-const img = (name: string, width: number, height: number): HeroImage => ({ src: `/hero/${name}.png`, width, height });
+const img = (name: string, width: number, height: number): HeroImage => ({ src: `/hero/${name}.webp`, width, height });
 
-const TURMERIC = img("turmeric", 729, 792);
-const GARLIC = img("garlic", 725, 956);
-const ONION = img("onion", 682, 927);
-const GINGER = img("ginger", 703, 939);
-const CARROT_CUBES = img("carrot-cubes", 701, 685);
+// One canvas size for every jar, one for every tray, so the three layered packs share a scale.
+const jar = (name: string) => img(name, 408, 548);
+const tray = (name: string) => img(name, 854, 834);
+
+const TURMERIC = jar("turmeric-powder");
+const GARLIC = jar("garlic-powder");
+const CARROT_CUBES = tray("diced-carrot-cubes");
+const MORINGA = jar("moringa-leaf-powder");
+const ALMONDS = jar("almonds");
 
 const heroSlideMeta: HeroSlideMeta[] = [
   {
     slug: "basic-spices", theme: "slide-spices", glyph: "✦", stamp: "pure",
-    images: [TURMERIC, img("chili", 723, 787), img("coriander", 722, 782)],
+    images: [TURMERIC, jar("chili-powder"), jar("coriander-powder")],
     thumb: TURMERIC,
     fallback: { price: 180, oldPrice: 220, rating: 4.9, reviews: 124, count: 24 },
   },
   {
     slug: "aromatics-powder", theme: "slide-aromatics", glyph: "✦", stamp: "pure",
-    images: [GARLIC, ONION, GINGER],
+    images: [GARLIC, jar("onion-powder"), jar("ginger-powder")],
     thumb: GARLIC,
     fallback: { price: 220, oldPrice: 270, rating: 4.8, reviews: 96, count: 4 },
   },
   {
     slug: "ready-to-cook", theme: "slide-ready", glyph: "❋", stamp: "fresh",
-    images: [img("curry-mix", 709, 692), CARROT_CUBES, img("broccoli", 724, 708)],
+    images: [tray("curry-mix-veg"), CARROT_CUBES, tray("fresh-broccoli")],
     thumb: CARROT_CUBES,
     fallback: { price: 95, oldPrice: 120, rating: 4.8, reviews: 86, count: 7 },
   },
   {
-    // The design reuses the onion and ginger cut-outs here as stand-ins for beetroot and herb mix.
     slug: "wellness-drinks", theme: "slide-wellness", glyph: "♧", stamp: "pure",
-    images: [img("moringa", 698, 923), ONION, GINGER],
-    thumb: null,
+    images: [MORINGA, jar("beetroot-powder"), jar("rosella-tea-powder")],
+    thumb: MORINGA,
     fallback: { price: 260, oldPrice: 320, rating: 4.7, reviews: 52, count: 5 },
   },
   {
     slug: "dry-food", theme: "slide-dry", glyph: "✹", stamp: "pure",
-    images: [img("nut-pack", 728, 711), img("cashew", 731, 716), img("dates", 732, 715)],
-    thumb: null,
+    images: [ALMONDS, jar("cashew-nuts"), jar("dates")],
+    thumb: ALMONDS,
     fallback: { price: 340, oldPrice: 420, rating: 4.9, reviews: 74, count: 6 },
   },
 ];
@@ -92,7 +95,10 @@ export default function Hero({ products }: { products: Product[] }) {
   const slideStats = useMemo(() => heroSlideMeta.map(({ slug, fallback }) => {
     const matches = products.filter((product) => product.category === slug);
     if (matches.length === 0) return fallback;
-    const cheapest = matches.reduce((low, product) => (product.price < low.price ? product : low));
+    // Coming-soon records carry price 0, so only sellable packs may set the "starting at" price.
+    const sellable = matches.filter((product) => getProductAvailability(product) !== "coming-soon");
+    if (sellable.length === 0) return { price: null, oldPrice: null, rating: null, reviews: 0, count: matches.length };
+    const cheapest = sellable.reduce((low, product) => (product.price < low.price ? product : low));
     const reviews = matches.reduce((sum, product) => sum + product.reviews, 0);
     const rating = matches.reduce((sum, product) => sum + product.rating, 0) / matches.length;
     return {
@@ -143,14 +149,14 @@ export default function Hero({ products }: { products: Product[] }) {
                     <h1>{copy.title}<em>{copy.titleEm}</em></h1>
                     <p>{copy.subtitle}</p>
                     <div className="hero-facts">
-                      <div>
+                      {stats.price !== null && <div>
                         <span className="hero-fact-label">{t.hero.priceFrom}</span>
                         <span className="hero-fact-price"><strong>{formatPrice(stats.price, language)}</strong><del>{formatPrice(stats.oldPrice, language)}</del></span>
-                      </div>
-                      <div>
+                      </div>}
+                      {stats.rating !== null && <div>
                         <span className="hero-fact-rating"><Star size={13} fill="currentColor" /> {formatNumber(stats.rating, language)}</span>
                         <span className="hero-fact-note">{t.hero.reviewsLabel.replace("{count}", formatNumber(stats.reviews, language))}</span>
-                      </div>
+                      </div>}
                       <div>
                         <span className="hero-fact-stock"><i /> {copy.stock}</span>
                         <span className="hero-fact-note">{t.categories.countLabel.replace("{count}", formatNumber(stats.count, language))}</span>
