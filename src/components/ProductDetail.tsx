@@ -11,7 +11,7 @@ import { cartAddition, useStore } from "@/lib/store";
 import { handleProductImageError } from "@/lib/imageFallback";
 
 export default function ProductDetail({ product }: { product: Product }) {
-  const { addToCart } = useStore();
+  const { cart, addToCart } = useStore();
   const { language, t } = useLanguage();
   const [quantity, setQuantity] = useState(1);
   const [activeTab, setActiveTab] = useState<"description" | "nutrition" | "storage">("description");
@@ -55,7 +55,7 @@ export default function ProductDetail({ product }: { product: Product }) {
           <div className="pdp-divider" />
           <div className="variant-section"><div className="variant-heading"><b>{t.pdp.weightHeading}</b><span>SKU: {product.sku || `RY-${product.id}01`}</span></div><div className="pdp-variants">{variants.map((variant) => <button type="button" className={variant.size === selectedVariant.size ? "selected" : ""} aria-pressed={variant.size === selectedVariant.size} onClick={() => setSelectedVariant(variant)} key={variant.size || "base"}>{variant.size || t.cart.defaultWeight}</button>)}</div></div>
           <div className="pdp-buy-row"><div className="pdp-quantity"><button disabled={!purchasable} onClick={() => setQuantity(Math.max(1, quantity - 1))} aria-label={t.pdp.decrease}><Minus size={15} /></button><b>{formatNumber(quantity, language)}</b><button disabled={!purchasable} onClick={() => setQuantity(quantity + 1)} aria-label={t.pdp.increase}><Plus size={15} /></button></div><button className="pdp-add-button" disabled={!purchasable} onClick={purchasable ? () => { addToCart(cartAddition(product, selectedVariant, quantity)); setCartOpen(true); } : undefined}><ShoppingBag size={18} /> {purchasable ? t.pdp.addToCart : unavailableLabel}</button></div>
-          {purchasable && <Link className="pdp-buy-now" href="/checkout">{t.pdp.buyNow} <ArrowRight size={18} /></Link>}
+          {purchasable && <Link className="pdp-buy-now" href="/checkout" onClick={() => { if (!cart.some((item) => item.id === product.id && item.variant === selectedVariant.size)) addToCart(cartAddition(product, selectedVariant, quantity)); }}>{t.pdp.buyNow} <ArrowRight size={18} /></Link>}
           <div className="pdp-delivery"><Truck size={18} /><span><b>{t.pdp.deliveryTitle}</b><small>{t.pdp.deliveryNote}</small></span></div>
           <div className="pdp-trust-row">{t.pdp.trustRow.map((item) => <span key={item}><Check size={14} /> {item}</span>)}</div>
           <div className="pdp-info-tabs"><div className="pdp-tab-list" role="tablist">{tabs.map((tab) => <button className={activeTab === tab.id ? "active" : ""} onClick={() => setActiveTab(tab.id)} role="tab" aria-selected={activeTab === tab.id} key={tab.id}>{tab.label}</button>)}</div><div className="pdp-tab-panel" role="tabpanel"><p>{detail[activeTab] || t.pdp.tabEmpty}</p></div></div>

@@ -12,14 +12,11 @@ type PaymentMethodFieldsProps = {
   /** Amount the customer is told to send, when paying up front. */
   amount: number;
   error?: string;
-  /** Distinguishes the radio group when both checkout flows are mounted. */
+  /** Name of the radio group. */
   name?: string;
 };
 
-/**
- * Payment selection shared by the checkout page and the home page checkout
- * modal, so the two flows cannot drift apart.
- */
+/** Payment selection on the checkout page. */
 export default function PaymentMethodFields({ value, onChange, transactionId, onTransactionIdChange, amount, error, name = "paymentMethod" }: PaymentMethodFieldsProps) {
   const { language, t } = useLanguage();
   const needsTransactionId = requiresTransactionId(value);

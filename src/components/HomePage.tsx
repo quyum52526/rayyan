@@ -9,16 +9,13 @@ import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import ProductGrid from "@/components/ProductGrid";
 import ProductQuickView from "@/components/ProductQuickView";
-import PaymentMethodFields from "@/components/PaymentMethodFields";
 import SiteFooter from "@/components/SiteFooter";
 import StoryCollage from "@/components/StoryCollage";
-import { requiresTransactionId, type PaymentMethod } from "@/lib/payment";
 import { cartAddition, useStore } from "@/lib/store";
 import { formatNumber, formatPrice, productTitle, useLanguage } from "@/context/LanguageContext";
 import { CATEGORIES, type CategorySlug } from "@/lib/categories";
 import { curatedWeeklyPicks, matchesQuery, type Product } from "@/lib/products";
 import { handleProductImageError } from "@/lib/imageFallback";
-import { deliveryFeeFor } from "@/lib/shipping";
 
 // Positional match to t.products.tabs. null means "no category filter".
 const productTabCategories: (CategorySlug[] | null)[] = [
@@ -28,21 +25,13 @@ const productTabCategories: (CategorySlug[] | null)[] = [
 ];
 
 export default function HomePage() {
-  const { products, catalogReady, cart, addToCart, removeFromCart, createOrder } = useStore();
+  const { products, catalogReady, cart, addToCart, removeFromCart } = useStore();
   const { language, t } = useLanguage();
   const [cartOpen, setCartOpen] = useState(false);
-  const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [search, setSearch] = useState("");
   const [liked, setLiked] = useState<number[]>([]);
   const [activeProduct, setActiveProduct] = useState<Product | null>(null);
   const [activeProductTab, setActiveProductTab] = useState(0);
-  const [checkoutName, setCheckoutName] = useState("");
-  const [checkoutPhone, setCheckoutPhone] = useState("");
-  const [checkoutAddress, setCheckoutAddress] = useState("");
-  const [checkoutZone, setCheckoutZone] = useState<"inside" | "outside">("inside");
-  const [checkoutPayment, setCheckoutPayment] = useState<PaymentMethod>("cod");
-  const [checkoutTransactionId, setCheckoutTransactionId] = useState("");
-  const [checkoutError, setCheckoutError] = useState("");
   // At most two picks per category, hot deals and best sellers first; the full catalog lives on /products.
   const weeklyPicks = useMemo(() => curatedWeeklyPicks(products, 2), [products]);
   const filteredProducts = useMemo(() => {
@@ -64,52 +53,6 @@ export default function HomePage() {
     onToggleWishlist: (id: number) => setLiked((current) => current.includes(id) ? current.filter((entry) => entry !== id) : [...current, id]),
     onAddToCart: addProductToCart,
     onQuickView: (product: Product) => setActiveProduct(product),
-  };
-  const checkoutDeliveryFee = deliveryFeeFor(checkoutZone);
-  const checkoutGrandTotal = total + checkoutDeliveryFee;
-  const checkoutNeedsTransactionId = requiresTransactionId(checkoutPayment);
-
-  const selectCheckoutPayment = (method: PaymentMethod) => {
-    setCheckoutPayment(method);
-    setCheckoutError("");
-    if (!requiresTransactionId(method)) setCheckoutTransactionId("");
-  };
-
-  const placeModalOrder = (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    if (!cart.length) return;
-
-    const trimmedTransactionId = checkoutTransactionId.trim();
-    if (checkoutNeedsTransactionId && !trimmedTransactionId) {
-      setCheckoutError(t.payment.trxRequired);
-      return;
-    }
-
-    const paymentSummary = checkoutNeedsTransactionId
-      ? t.payment.digitalSummary.replace("{trx}", trimmedTransactionId)
-      : t.payment.codSummary.replace("{amount}", formatPrice(checkoutGrandTotal, language));
-
-    createOrder({
-      customerName: checkoutName,
-      phone: checkoutPhone,
-      address: checkoutAddress,
-      zone: checkoutZone,
-      paymentMethod: checkoutPayment,
-      ...(checkoutNeedsTransactionId ? { transactionId: trimmedTransactionId } : {}),
-      items: cart,
-      subtotal: total,
-      deliveryFee: checkoutDeliveryFee,
-      grandTotal: checkoutGrandTotal,
-    });
-
-    setCheckoutError("");
-    setCheckoutOpen(false);
-    setCheckoutName(""); setCheckoutPhone(""); setCheckoutAddress("");
-    setCheckoutPayment("cod"); setCheckoutTransactionId("");
-    window.alert(`${t.checkout.orderPlacedAlert}
-
-${t.payment.summaryLabel}: ${t.payment.methods[checkoutPayment]}
-${paymentSummary}`);
   };
 
   return (
@@ -141,8 +84,7 @@ ${paymentSummary}`);
       <SiteFooter />
 
       {activeProduct && <ProductQuickView key={activeProduct.id} product={activeProduct} onClose={() => setActiveProduct(null)} onAddToCart={(addition) => { addToCart(addition); setActiveProduct(null); setCartOpen(true); }} />}
-      {cartOpen && <div className="drawer-backdrop" onClick={() => setCartOpen(false)}><aside className="cart-drawer" onClick={(event) => event.stopPropagation()}><div className="drawer-header"><div><p className="kicker">{t.cart.kicker}</p><h2>{t.cart.title} <span>({formatNumber(cart.length, language)})</span></h2></div><button className="close-button" onClick={() => setCartOpen(false)} aria-label={t.cart.close}><X size={20} /></button></div><div className="free-shipping"><div><Truck size={16} /><span>{t.cart.deliveryRates}</span></div></div><div className="drawer-items">{cart.map((item, index) => <div className="drawer-item" key={`${item.id}-${index}`}><img src={item.image} alt={productTitle(item, language)} onError={handleProductImageError} /><div><h3>{productTitle(item, language)}</h3><p>{item.variant || t.cart.defaultWeight}</p><strong>{formatPrice(item.price, language)}</strong></div><button onClick={() => removeFromCart(index)} aria-label={t.cart.removeItem}><X size={15} /></button></div>)}</div><div className="drawer-footer"><div><span>{t.cart.subtotal}</span><strong>{formatPrice(total, language)}</strong></div><p>{t.cart.deliveryNote}</p><button className="primary-button checkout-button" onClick={() => { setCartOpen(false); setCheckoutOpen(true); }}>{t.cart.checkout} <ArrowRight size={17} /></button></div></aside></div>}
-      {checkoutOpen && <div className="modal-backdrop" onClick={() => setCheckoutOpen(false)}><div className="checkout-modal" onClick={(event) => event.stopPropagation()}><button className="close-button" onClick={() => setCheckoutOpen(false)} aria-label={t.modal.close}><X size={20} /></button><form className="checkout-form" onSubmit={placeModalOrder}><p className="kicker">{t.checkout.kicker}</p><h2>{t.checkout.heading}</h2><p className="checkout-intro">{t.checkout.intro}</p><label>{t.checkout.name}<input required value={checkoutName} onChange={(event) => setCheckoutName(event.target.value)} placeholder={t.checkout.namePlaceholder} /></label><label>{t.checkout.phone}<input required value={checkoutPhone} onChange={(event) => setCheckoutPhone(event.target.value)} placeholder={t.checkout.phonePlaceholder} /></label><label>{t.checkout.address}<textarea required value={checkoutAddress} onChange={(event) => setCheckoutAddress(event.target.value)} placeholder={t.checkout.addressPlaceholder} rows={3} /></label><label>{t.checkout.zone}<select value={checkoutZone} onChange={(event) => setCheckoutZone(event.target.value as "inside" | "outside")}><option value="inside">{t.checkout.zoneInside}</option><option value="outside">{t.checkout.zoneOutside}</option></select></label><h3>{t.payment.heading}</h3><PaymentMethodFields value={checkoutPayment} onChange={selectCheckoutPayment} transactionId={checkoutTransactionId} onTransactionIdChange={(next) => { setCheckoutTransactionId(next); setCheckoutError(""); }} amount={checkoutGrandTotal} error={checkoutError} name="homeModalPayment" /><button className="primary-button place-order" disabled={!cart.length}>{cart.length ? t.checkout.placeOrder : t.checkout.emptyCart} <ArrowRight size={17} /></button></form><div className="checkout-summary"><p className="kicker">{t.checkout.summaryKicker}</p><h2>{t.checkout.summaryHeading}</h2>{cart.map((item, index) => <div className="summary-item" key={`${item.id}-${index}`}><img src={item.image} alt="" onError={handleProductImageError} /><span>{productTitle(item, language)}<small>{item.variant || t.cart.defaultWeight} × {formatNumber(1, language)}</small></span><b>{formatPrice(item.price, language)}</b></div>)}<div className="summary-line"><span>{t.checkout.subtotal}</span><b>{formatPrice(total, language)}</b></div><div className="summary-line"><span>{t.checkout.delivery}</span><b>{formatPrice(checkoutDeliveryFee, language)}</b></div><div className="summary-line"><span>{t.payment.summaryLabel}</span><b>{t.payment.methods[checkoutPayment]}</b></div><div className="summary-total"><span>{t.checkout.grandTotal}</span><strong>{formatPrice(checkoutGrandTotal, language)}</strong></div><div className="secure-note"><Check size={15} /> {t.checkout.secureNote}</div></div></div></div>}
+      {cartOpen && <div className="drawer-backdrop" onClick={() => setCartOpen(false)}><aside className="cart-drawer" onClick={(event) => event.stopPropagation()}><div className="drawer-header"><div><p className="kicker">{t.cart.kicker}</p><h2>{t.cart.title} <span>({formatNumber(cart.length, language)})</span></h2></div><button className="close-button" onClick={() => setCartOpen(false)} aria-label={t.cart.close}><X size={20} /></button></div><div className="free-shipping"><div><Truck size={16} /><span>{t.cart.deliveryRates}</span></div></div><div className="drawer-items">{cart.map((item, index) => <div className="drawer-item" key={`${item.id}-${index}`}><img src={item.image} alt={productTitle(item, language)} onError={handleProductImageError} /><div><h3>{productTitle(item, language)}</h3><p>{item.variant || t.cart.defaultWeight}</p><strong>{formatPrice(item.price, language)}</strong></div><button onClick={() => removeFromCart(index)} aria-label={t.cart.removeItem}><X size={15} /></button></div>)}</div><div className="drawer-footer"><div><span>{t.cart.subtotal}</span><strong>{formatPrice(total, language)}</strong></div><p>{t.cart.deliveryNote}</p><Link className="primary-button checkout-button" href="/checkout">{t.cart.checkout} <ArrowRight size={17} /></Link></div></aside></div>}
     </main>
   );
 }

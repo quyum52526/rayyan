@@ -56,7 +56,8 @@ type StoreContextValue = {
   addToCart: (addition: CartAddition) => void;
   removeFromCart: (index: number) => void;
   clearCart: () => void;
-  createOrder: (order: Omit<CustomerOrder, "id" | "createdAt" | "status">) => void;
+  /** Records the order in this browser and returns it. Sending it to the shop is the caller's job. */
+  createOrder: (order: Omit<CustomerOrder, "id" | "createdAt" | "status">) => CustomerOrder;
   updateOrderStatus: (id: string, status: OrderStatus) => void;
 };
 
@@ -347,8 +348,10 @@ export function StoreProvider({ children, initialProducts = [] }: { children: Re
     }),
     clearCart: () => setStoredCart([]),
     createOrder: (order) => {
-      setOrders((current) => [{ ...order, id: `RY-${Date.now().toString().slice(-6)}`, createdAt: new Date().toISOString(), status: "pending" }, ...current]);
+      const placed: CustomerOrder = { ...order, id: `RY-${Date.now().toString().slice(-6)}`, createdAt: new Date().toISOString(), status: "pending" };
+      setOrders((current) => [placed, ...current]);
       setStoredCart([]);
+      return placed;
     },
     updateOrderStatus: (id, status) => setOrders((current) => current.map((order) => order.id === id ? { ...order, status } : order)),
   };

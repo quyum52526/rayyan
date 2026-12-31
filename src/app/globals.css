@@ -339,3 +339,4 @@ button, input, textarea, select { font: inherit; } button, a { -webkit-tap-highl
 @media (max-width: 620px) { .all-products-filters { justify-content:flex-start; } .all-products-sort { width:100%; justify-content:space-between; } }
 .product-stock { display:inline-flex; align-items:center; gap:6px; margin-bottom:8px; color:#35703b; font:600 12px/1.4 'Hind Siliguri',sans-serif; }
 .product-stock i { width:6px; height:6px; border-radius:50%; background:currentColor; }
+.order-success .whatsapp-button { margin:0 auto 22px; background:#1f7a4d; color:#fff; }

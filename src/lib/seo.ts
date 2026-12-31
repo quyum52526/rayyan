@@ -5,6 +5,8 @@ import { defaultVariant, getProductAvailability, type Product } from "@/lib/prod
 /** The one address search engines should index; the vercel.app mirror canonicalises here. */
 export const SITE_URL = "https://www.rayyan.com.bd";
 export const SITE_NAME = "RAYYAN";
+export const FACEBOOK_URL = "https://www.facebook.com/rayyanplc";
+export const INSTAGRAM_URL = "https://www.instagram.com/rayyanplc";
 export const DEFAULT_DESCRIPTION =
   "RAYYAN থেকে অনলাইনে কিনুন গুঁড়া ও আস্ত মসলা, রেডি-টু-কুক কাটা সবজি ও মাছ, বাদাম, ড্রাই ফুড এবং মরিঙ্গা-বিটরুটের মতো ভেষজ পাউডার। সারা বাংলাদেশে ক্যাশ অন ডেলিভারি।";
 
@@ -61,6 +63,7 @@ export function siteJsonLd() {
         telephone: "+8801962434901",
         email: "hello@rayyan.com.bd",
         address: { "@type": "PostalAddress", streetAddress: "4 No. Ward, Chandgaon", addressLocality: "Chattogram", addressCountry: "BD" },
+        sameAs: [FACEBOOK_URL, INSTAGRAM_URL],
         areaServed: { "@type": "Country", name: "Bangladesh" },
       },
       { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL, inLanguage: "bn-BD", publisher: { "@id": ORGANIZATION_ID } },

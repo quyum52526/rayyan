@@ -48,7 +48,7 @@ type Translation = {
     zoneOutside: string; paymentHeading: string; cod: string; selected: string; placeOrder: string; emptyCart: string;
     summaryKicker: string; summaryHeading: string; subtotal: string; delivery: string; grandTotal: string;
     benefitDelivery: string; benefitCod: string; secureNote: string;
-    successKicker: string; successHeading: string; successBody: string; continueShopping: string; adminLink: string; orderPlacedAlert: string;
+    successKicker: string; successHeading: string; successBody: string; continueShopping: string; sendWhatsApp: string;
   };
   payment: {
     heading: string; methods: { cod: string; bkash: string; nagad: string };
@@ -154,11 +154,11 @@ const translations: Record<Language, Translation> = {
       intro: "আপনার ঠিকানা দিন, আমরা যত্ন করে প্যাক করে পাঠিয়ে দেব।", name: "আপনার নাম", namePlaceholder: "পুরো নাম লিখুন",
       phone: "ফোন নম্বর", phonePlaceholder: "01XXXXXXXXX", address: "সম্পূর্ণ ঠিকানা", addressPlaceholder: "বাসা, রোড, এলাকা লিখুন",
       zone: "ডেলিভারি জোন", zoneInside: "চট্টগ্রামের ভেতরে — ৳৬০", zoneOutside: "চট্টগ্রামের বাহিরে — ৳১২০",
-      paymentHeading: "পেমেন্ট পদ্ধতি", cod: "ক্যাশ অন ডেলিভারি", selected: "নির্বাচিত", placeOrder: "অর্ডার নিশ্চিত করুন", emptyCart: "কার্ট খালি",
+      paymentHeading: "পেমেন্ট পদ্ধতি", cod: "ক্যাশ অন ডেলিভারি", selected: "নির্বাচিত", placeOrder: "WhatsApp-এ অর্ডার করুন", emptyCart: "কার্ট খালি",
       summaryKicker: "আপনার অর্ডার", summaryHeading: "অর্ডার সামারি", subtotal: "সাবটোটাল", delivery: "ডেলিভারি", grandTotal: "সর্বমোট",
       benefitDelivery: "ঢাকায় ২৪–৪৮ ঘণ্টায় ডেলিভারি", benefitCod: "পণ্য হাতে, তারপর পেমেন্ট", secureNote: "নিরাপদ এবং বিশ্বস্ত অর্ডার",
-      successKicker: "অর্ডার গ্রহণ করা হয়েছে", successHeading: "ধন্যবাদ", successBody: "আপনার অর্ডারটি RAYYAN টিমের কাছে পৌঁছে গেছে। খুব শিগগিরই আমরা আপনার সঙ্গে যোগাযোগ করব।",
-      continueShopping: "শপিং চালিয়ে যান", adminLink: "অর্ডার ম্যানেজমেন্ট দেখুন", orderPlacedAlert: "ধন্যবাদ! আপনার অর্ডারটি গ্রহণ করা হয়েছে।",
+      successKicker: "আর একটা ধাপ বাকি", successHeading: "WhatsApp-এ Send চাপুন", successBody: "আপনার অর্ডারের মেসেজ তৈরি। WhatsApp খুলে Send চাপলেই অর্ডার আমাদের কাছে পৌঁছাবে। WhatsApp না খুললে নিচের বাটনে চাপুন।",
+      continueShopping: "শপিং চালিয়ে যান", sendWhatsApp: "WhatsApp-এ অর্ডার পাঠান",
     },
     payment: {
       heading: "পেমেন্ট পদ্ধতি",
@@ -277,11 +277,11 @@ const translations: Record<Language, Translation> = {
       intro: "Share your address and we will pack it with care and send it over.", name: "Your name", namePlaceholder: "Enter your full name",
       phone: "Phone number", phonePlaceholder: "01XXXXXXXXX", address: "Full address", addressPlaceholder: "House, road, area",
       zone: "Delivery zone", zoneInside: "Inside Chittagong — ৳60", zoneOutside: "Outside Chittagong — ৳120",
-      paymentHeading: "Payment method", cod: "Cash on delivery", selected: "Selected", placeOrder: "Confirm order", emptyCart: "Cart is empty",
+      paymentHeading: "Payment method", cod: "Cash on delivery", selected: "Selected", placeOrder: "Order on WhatsApp", emptyCart: "Cart is empty",
       summaryKicker: "Your order", summaryHeading: "Order summary", subtotal: "Subtotal", delivery: "Delivery", grandTotal: "Total",
       benefitDelivery: "Delivery in Dhaka within 24–48 hours", benefitCod: "Pay once it reaches you", secureNote: "Safe and trusted ordering",
-      successKicker: "Order received", successHeading: "Thank you", successBody: "Your order has reached the RAYYAN team. We will get in touch with you very soon.",
-      continueShopping: "Continue shopping", adminLink: "Open order management", orderPlacedAlert: "Thank you! Your order has been received.",
+      successKicker: "One step left", successHeading: "Press Send in WhatsApp", successBody: "Your order message is ready. It reaches us once you press Send in WhatsApp. If WhatsApp did not open, use the button below.",
+      continueShopping: "Continue shopping", sendWhatsApp: "Send order on WhatsApp",
     },
     payment: {
       heading: "Payment method",

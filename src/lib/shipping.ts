@@ -1,6 +1,5 @@
 /**
- * Single source of truth for delivery pricing. Both checkout paths (the /checkout page and
- * the home-page checkout modal) read from here so the two can never drift apart.
+ * Single source of truth for delivery pricing.
  */
 export type DeliveryZone = "inside" | "outside";
 

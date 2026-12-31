@@ -4,6 +4,8 @@ import { ArrowRight, ChevronRight, Clock, LockKeyhole, Mail, MapPin, MessageCirc
 import Link from "next/link";
 import { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { FACEBOOK_URL, INSTAGRAM_URL } from "@/lib/seo";
+import { WHATSAPP_URL } from "@/lib/whatsapp";
 
 type BrandIconProps = { size?: number };
 
@@ -15,12 +17,6 @@ function InstagramMark({ size = 16 }: BrandIconProps) {
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none" /></svg>;
 }
 
-function YoutubeMark({ size = 16 }: BrandIconProps) {
-  return <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.75-1.77C18.3 5 12 5 12 5s-6.3 0-7.85.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.75 1.77C5.7 19 12 19 12 19s6.3 0 7.85-.43a2.5 2.5 0 0 0 1.75-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10.2 14.9V9.1L15.1 12l-4.9 2.9Z" /></svg>;
-}
-
-const WHATSAPP_URL = "https://wa.me/8801962434901";
-
 /** Normalises a stored phone string to an E.164 `tel:` target, local `0…` form included. */
 function telHref(phone: string) {
   const digits = phone.replace(/\D/g, "");
@@ -29,9 +25,8 @@ function telHref(phone: string) {
 }
 
 const socialLinks = [
-  { label: "Facebook", href: "https://facebook.com", Icon: FacebookMark },
-  { label: "Instagram", href: "https://instagram.com", Icon: InstagramMark },
-  { label: "YouTube", href: "https://youtube.com", Icon: YoutubeMark },
+  { label: "Facebook", href: FACEBOOK_URL, Icon: FacebookMark },
+  { label: "Instagram", href: INSTAGRAM_URL, Icon: InstagramMark },
   { label: "WhatsApp", href: WHATSAPP_URL, Icon: MessageCircle },
 ];
 
