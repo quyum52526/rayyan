@@ -71,6 +71,7 @@ export default function ProductCard({ product, liked, onToggleWishlist, onAddToC
           <span className="product-kicker">{t.card.kicker} · {localizeCategory(product.category, language)}</span>
           <h3>{title}</h3>
           <p>{secondaryTitle}</p>
+          {product.stock > 0 && <span className="product-stock"><i /> {t.card.stockLeft.replace("{count}", formatNumber(product.stock, language))}</span>}
           <div className="product-bottom product-bottom-precision">
             {availability === "coming-soon"
               ? <span className="product-availability">{unavailableLabel}</span>

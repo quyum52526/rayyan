@@ -337,3 +337,5 @@ button, input, textarea, select { font: inherit; } button, a { -webkit-tap-highl
 .all-products-sort { display:flex; align-items:center; gap:8px; color:var(--muted); font:600 12px 'Hind Siliguri',sans-serif; }
 .all-products-sort select { border:1px solid #dbcabc; background:#fff; padding:7px 10px; color:var(--maroon); font:600 12px 'Hind Siliguri',sans-serif; }
 @media (max-width: 620px) { .all-products-filters { justify-content:flex-start; } .all-products-sort { width:100%; justify-content:space-between; } }
+.product-stock { display:inline-flex; align-items:center; gap:6px; margin-bottom:8px; color:#35703b; font:600 12px/1.4 'Hind Siliguri',sans-serif; }
+.product-stock i { width:6px; height:6px; border-radius:50%; background:currentColor; }

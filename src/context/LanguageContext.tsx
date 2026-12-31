@@ -25,7 +25,7 @@ type Translation = {
   products: { kicker: string; heading: string; tabs: string[]; emptyTitle: string; emptyBody: string };
   story: { kicker: string; headingTop: string; headingEm: string; body: string; points: string[]; cta: string; badgeNumber: string; badgeText: string; imageAlt: string };
   footer: {
-    tagline: string; copyright: string; about: string; familiesCount: string; familiesNote: string;
+    tagline: string; copyright: string; about: string;
     newsletterKicker: string; newsletterHeading: string; newsletterHighlight: string; newsletterNote: string; newsletterCode: string;
     newsletterPlaceholder: string; newsletterButton: string; newsletterSuccess: string; newsletterInvalid: string;
     categoriesTitle: string; categoryLinks: FooterLink[]; viewAll: string;
@@ -34,7 +34,7 @@ type Translation = {
     paymentLabel: string; paymentMethods: string[]; secureNote: string;
     legalLinks: FooterLink[]; packedIn: string;
   };
-  card: { kicker: string; addToCart: string; quickView: string; wishlist: string; cartAction: string; ingredientsAlt: string; off: string; comingSoon: string; outOfStock: string };
+  card: { kicker: string; addToCart: string; quickView: string; wishlist: string; cartAction: string; ingredientsAlt: string; off: string; comingSoon: string; stockLeft: string; outOfStock: string };
   pdp: {
     back: string; home: string; cart: string; reviews: string; inStock: string; weightHeading: string;
     decrease: string; increase: string; addToCart: string; buyNow: string; deliveryTitle: string; deliveryNote: string;
@@ -72,7 +72,7 @@ const translations: Record<Language, Translation> = {
         { title: "বাটা মসলার ", titleEm: "সহজ বিকল্প", subtitle: "পেঁয়াজ, আদা, রসুন ও কাঁচা মরিচের খাঁটি গুঁড়া — বাটার ঝামেলা ছাড়াই", badge: "সময় সাশ্রয়ী", button: "গুঁড়া মসলা দেখুন", stock: "স্টকে আছে", imageAlts: ["রসুন গুঁড়া", "পেঁয়াজ গুঁড়া", "আদার গুঁড়া"] },
         { title: "ধোয়া ও কাটা ", titleEm: "রেডি-টু-কুক সবজি", subtitle: "ভ্যাকুয়াম প্যাকড ফ্রেশ কাটিং, রান্নার সময় বাঁচান অর্ধেক", badge: "ভ্যাকুয়াম সিল্ড", button: "সবজি অর্ডার করুন", stock: "আজ কাটা, আজ প্যাক", imageAlts: ["দেশি কারি মিক্স", "কিউব গাজর", "কাটা ব্রকলি"] },
         { title: "সুপারফুড ও ", titleEm: "ভেষজ পাউডার", subtitle: "মরিঙ্গা ও বিটরুট পাউডারে দিন শুরু হোক সুস্থতায়", badge: "ভেষজ শক্তি", button: "ভেষজ পাউডার দেখুন", stock: "স্টকে আছে", imageAlts: ["মরিঙ্গা পাউডার", "বিটরুট পাউডার", "রোজেলা চা পাউডার"] },
-        { title: "শুকনো খাবার ও ", titleEm: "বাদামের প্যাক", subtitle: "কাঠবাদাম, কাজু ও খেজুর — এয়ারটাইট প্যাকে সংরক্ষিত", badge: "বাছাইকৃত", button: "ড্রাই ফুড দেখুন", stock: "শীঘ্রই আসছে", imageAlts: ["কাঠবাদাম", "কাজু বাদাম", "খেজুর"] },
+        { title: "শুকনো খাবার ও ", titleEm: "বাদামের প্যাক", subtitle: "কাঠবাদাম, কাজু ও খেজুর — এয়ারটাইট প্যাকে সংরক্ষিত", badge: "বাছাইকৃত", button: "ড্রাই ফুড দেখুন", stock: "স্টকে আছে", imageAlts: ["কাঠবাদাম", "কাজু বাদাম", "খেজুর"] },
       ],
       priceFrom: "শুরু মাত্র", reviewsLabel: "{count} রিভিউ", delivery: "ঢাকায় ২৪–৪৮ ঘণ্টায় ডেলিভারি · ৳১০০০+ অর্ডারে ফ্রি",
       categories: "ক্যাটাগরি দেখুন", pure: "খাঁটি", fresh: "FRESH", previous: "আগের স্লাইড", next: "পরের স্লাইড", select: "হিরো স্লাইড নির্বাচন", slide: "নম্বর স্লাইড",
@@ -98,7 +98,6 @@ const translations: Record<Language, Translation> = {
     footer: {
       tagline: "রসনায় বিশুদ্ধতা", copyright: "© ২০২৬ RAYYAN Bangladesh · সর্বস্বত্ব সংরক্ষিত",
       about: "আমরা বিশ্বাস করি, ভালো রান্নার জন্য ভালো উপকরণই যথেষ্ট। খাঁটি মসলা, অর্গানিক প্যান্ট্রি স্ট্যাপল ও রেডি-টু-কুক সবজি — সরাসরি আপনার ঘরে।",
-      familiesCount: "৫,০০০+", familiesNote: "পরিবার আমাদের রান্নাঘরে ভরসা রাখে",
       newsletterKicker: "RAYYAN NEWSLETTER", newsletterHeading: "নতুন পণ্য আর অফারের খবর", newsletterHighlight: "আগে পান",
       newsletterNote: "প্রথম অর্ডারে ১০% ছাড় পেতে কোড ব্যবহার করুন", newsletterCode: "RAYYAN25",
       newsletterPlaceholder: "আপনার ইমেইল দিন", newsletterButton: "সাবস্ক্রাইব করুন",
@@ -134,7 +133,7 @@ const translations: Record<Language, Translation> = {
       ],
       packedIn: "✦ ঢাকায় প্যাক করা",
     },
-    card: { kicker: "RAYYAN GOURMET", addToCart: "কার্ট-এ যোগ করুন", quickView: "দ্রুত দেখুন", wishlist: "উইশলিস্টে যোগ করুন", cartAction: "কার্টে যোগ করুন", ingredientsAlt: "উপকরণ", off: "OFF", comingSoon: "শীঘ্রই আসছে", outOfStock: "স্টক শেষ" },
+    card: { kicker: "RAYYAN GOURMET", addToCart: "কার্ট-এ যোগ করুন", quickView: "দ্রুত দেখুন", wishlist: "উইশলিস্টে যোগ করুন", cartAction: "কার্টে যোগ করুন", ingredientsAlt: "উপকরণ", off: "OFF", comingSoon: "দাম শীঘ্রই আসছে", stockLeft: "স্টকে আছে · {count}টি", outOfStock: "স্টক শেষ" },
     pdp: {
       back: "শপিং চালিয়ে যান", home: "হোম", cart: "কার্ট", reviews: "রিভিউ", inStock: "স্টকে আছে",
       weightHeading: "ওজন / সাইজ",
@@ -196,7 +195,7 @@ const translations: Record<Language, Translation> = {
         { title: "The easy alternative ", titleEm: "to grinding", subtitle: "Pure onion, ginger, garlic and green chili powders — no grinding needed", badge: "Time saving", button: "Explore herb powders", stock: "In stock", imageAlts: ["Garlic powder", "Onion powder", "Ginger powder"] },
         { title: "Washed and cut ", titleEm: "ready-to-cook vegetables", subtitle: "Vacuum-packed fresh cuts that cut your cooking time in half", badge: "Vacuum sealed", button: "Order vegetables", stock: "Cut today, packed today", imageAlts: ["Country curry mix", "Diced carrots", "Cut broccoli"] },
         { title: "Superfood and ", titleEm: "herbal powders", subtitle: "Start the day well with moringa and beetroot powders", badge: "Herbal strength", button: "Explore herbal powders", stock: "In stock", imageAlts: ["Moringa powder", "Beetroot powder", "Rosella tea powder"] },
-        { title: "Dry foods and ", titleEm: "nut packs", subtitle: "Almonds, cashews and dates — sealed in airtight packs", badge: "Hand picked", button: "Explore dry food", stock: "Coming soon", imageAlts: ["Almonds", "Cashew nuts", "Dates"] },
+        { title: "Dry foods and ", titleEm: "nut packs", subtitle: "Almonds, cashews and dates — sealed in airtight packs", badge: "Hand picked", button: "Explore dry food", stock: "In stock", imageAlts: ["Almonds", "Cashew nuts", "Dates"] },
       ],
       priceFrom: "Starting at", reviewsLabel: "{count} reviews", delivery: "Delivered in Dhaka within 24–48 hours · free over ৳1000",
       categories: "Explore categories", pure: "Pure", fresh: "FRESH", previous: "Previous slide", next: "Next slide", select: "Select hero slide", slide: "slide",
@@ -222,7 +221,6 @@ const translations: Record<Language, Translation> = {
     footer: {
       tagline: "Purity in every taste", copyright: "© 2026 RAYYAN Bangladesh · All rights reserved",
       about: "We believe good cooking only needs good ingredients. Pure spices, organic pantry staples and ready-to-cook vegetables — delivered straight to your home.",
-      familiesCount: "5,000+", familiesNote: "families trust our kitchen",
       newsletterKicker: "RAYYAN NEWSLETTER", newsletterHeading: "Get new products and offers", newsletterHighlight: "first",
       newsletterNote: "Use this code for 10% off your first order", newsletterCode: "RAYYAN25",
       newsletterPlaceholder: "Enter your email", newsletterButton: "Subscribe",
@@ -258,7 +256,7 @@ const translations: Record<Language, Translation> = {
       ],
       packedIn: "✦ Packed in Dhaka",
     },
-    card: { kicker: "RAYYAN GOURMET", addToCart: "Add to cart", quickView: "Quick view", wishlist: "Add to wishlist", cartAction: "Add to cart", ingredientsAlt: "ingredients", off: "OFF", comingSoon: "Coming Soon", outOfStock: "Stock Out" },
+    card: { kicker: "RAYYAN GOURMET", addToCart: "Add to cart", quickView: "Quick view", wishlist: "Add to wishlist", cartAction: "Add to cart", ingredientsAlt: "ingredients", off: "OFF", comingSoon: "Price coming soon", stockLeft: "In stock · {count}", outOfStock: "Stock Out" },
     pdp: {
       back: "Continue shopping", home: "Home", cart: "Cart", reviews: "reviews", inStock: "In stock",
       weightHeading: "Weight / size",

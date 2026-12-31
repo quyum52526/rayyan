@@ -69,7 +69,6 @@ export default function SiteFooter() {
         <div className="footer-brand">
           <div className="footer-logo">RAYYAN<span>{f.tagline}</span></div>
           <p>{f.about}</p>
-          <div className="footer-families"><strong>{f.familiesCount}</strong><span>{f.familiesNote}</span></div>
           <div className="footer-social">
             {socialLinks.map(({ label, href, Icon }) => <a key={label} href={href} aria-label={label} target="_blank" rel="noreferrer"><Icon size={16} /></a>)}
           </div>
