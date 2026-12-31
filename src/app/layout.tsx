@@ -3,6 +3,8 @@ import "./globals.css";
 import { StoreProvider } from "@/lib/store";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { getProductsSafe } from "@/lib/product-data";
+import JsonLd from "@/components/JsonLd";
+import { DEFAULT_DESCRIPTION, SITE_URL, siteJsonLd } from "@/lib/seo";
 
 /**
  * The catalog lives in Vercel Blob and changes whenever the admin saves a product, so the
@@ -12,9 +14,12 @@ import { getProductsSafe } from "@/lib/product-data";
  */
 export const dynamic = "force-dynamic";
 
+// No canonical here: a layout's canonical would be inherited by every page that sets none.
 export const metadata: Metadata = {
-  title: "RAYYAN | খাঁটি মসলা ও রেডি-টু-কুক গ্রোসারি",
-  description: "খাঁটি মসলা, অর্গানিক প্যান্ট্রি স্ট্যাপল ও রেডি-টু-কুক সবজি।",
+  metadataBase: new URL(SITE_URL),
+  title: "RAYYAN | মসলা, ড্রাই ফুড ও রেডি-টু-কুক গ্রোসারি",
+  description: DEFAULT_DESCRIPTION,
+  verification: { other: { "msvalidate.01": "38B3A729B52610FF4F770FD6771293FB" } },
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
@@ -25,6 +30,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="bn">
       <body>
+        <JsonLd data={siteJsonLd()} />
         <LanguageProvider>
           <StoreProvider initialProducts={initialProducts}>{children}</StoreProvider>
         </LanguageProvider>

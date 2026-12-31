@@ -141,12 +141,13 @@ export default function Hero({ products }: { products: Product[] }) {
             const copy = t.hero.slides[index];
             const stats = slideStats[index];
             const [main, left, right] = meta.images;
+            const Heading = index === 0 ? "h1" : "h2";
             return (
               <div className={`carousel-slide ${meta.theme}`} key={meta.slug} aria-hidden={index !== activeSlide}>
                 <div className="carousel-inner">
                   <div className="carousel-copy">
                     <div className="eyebrow"><span className="eyebrow-glyph">{meta.glyph}</span> {copy.badge} · {categoryLabel(meta.slug, language)}</div>
-                    <h1>{copy.title}<em>{copy.titleEm}</em></h1>
+                    <Heading className="hero-title">{copy.title}<em>{copy.titleEm}</em></Heading>
                     <p>{copy.subtitle}</p>
                     <div className="hero-facts">
                       {stats.price !== null && <div>

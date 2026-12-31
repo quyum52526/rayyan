@@ -18,6 +18,8 @@ export default function CategoryBanner({ slug, count, showViewAll = true }: Cate
   const { language, t } = useLanguage();
   const category = getCategory(slug);
   if (!category) return null;
+  // On its own landing page the banner is the page title; on the homepage it opens a section.
+  const Heading = showViewAll ? "h2" : "h1";
 
   return (
     <div className="category-banner">
@@ -30,7 +32,7 @@ export default function CategoryBanner({ slug, count, showViewAll = true }: Cate
           {t.categories.kicker}
           {count !== undefined && <span> · {t.categories.countLabel.replace("{count}", formatNumber(count, language))}</span>}
         </p>
-        <h2>{categoryLabel(slug, language)}</h2>
+        <Heading>{categoryLabel(slug, language)}</Heading>
         <p className="category-banner-subtitle">{categorySubtitle(slug, language)}</p>
       </div>
       {showViewAll && (

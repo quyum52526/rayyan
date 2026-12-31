@@ -12,7 +12,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/green-cardamom-pack.webp",
-    "image2": "/images/products/whole-spices/green-cardamom-pack.webp"
+    "image2": "/images/products/whole-spices/green-cardamom-pack.webp",
+    "description": "বাছাই করা সবুজ এলাচ। পোলাও, বিরিয়ানি, পায়েস, সেমাই ও মসলা চায়ে মিষ্টি ঘ্রাণের জন্য ব্যবহার করুন।"
   },
   {
     "id": 9002,
@@ -27,7 +28,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/ceylon-cinnamon-sticks-pack.webp",
-    "image2": "/images/products/whole-spices/ceylon-cinnamon-sticks-pack.webp"
+    "image2": "/images/products/whole-spices/ceylon-cinnamon-sticks-pack.webp",
+    "description": "আস্ত দারচিনির কাঠি। মাংস, পোলাও, পায়েস ও চায়ে গোটা দিন, অথবা গুঁড়া করে মসলার মিশ্রণে মেশান।"
   },
   {
     "id": 9003,
@@ -42,7 +44,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/whole-aromatic-cloves-pack.webp",
-    "image2": "/images/products/whole-spices/whole-aromatic-cloves-pack.webp"
+    "image2": "/images/products/whole-spices/whole-aromatic-cloves-pack.webp",
+    "description": "বাছাই করা আস্ত লবঙ্গ। বিরিয়ানি, মাংস, গরম মসলার মিশ্রণ ও চায়ে কড়া ঘ্রাণ দেয়।"
   },
   {
     "id": 9004,
@@ -57,7 +60,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/whole-black-peppercorns-pack.webp",
-    "image2": "/images/products/whole-spices/whole-black-peppercorns-pack.webp"
+    "image2": "/images/products/whole-spices/whole-black-peppercorns-pack.webp",
+    "description": "আস্ত কালো গোলমরিচ। মাংস ও পোলাওয়ে গোটা দিন, কিংবা তাজা গুঁড়া করে স্যুপ, ডিম ও স্টেকে ছিটিয়ে নিন।"
   },
   {
     "id": 9005,
@@ -72,7 +76,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/shahi-garam-masala-whole-blend-pack.webp",
-    "image2": "/images/products/whole-spices/shahi-garam-masala-whole-blend-pack.webp"
+    "image2": "/images/products/whole-spices/shahi-garam-masala-whole-blend-pack.webp",
+    "description": "গোলমরিচ, দারচিনি, এলাচ ও স্টার অ্যানিসের আস্ত গরম মসলার কম্বো। মাংস, কোরমা ও পোলাওয়ের জন্য এক জারেই সব।"
   },
   {
     "id": 9006,
@@ -87,7 +92,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/shahi-biryani-kacchi-spice-blend-pack.webp",
-    "image2": "/images/products/whole-spices/shahi-biryani-kacchi-spice-blend-pack.webp"
+    "image2": "/images/products/whole-spices/shahi-biryani-kacchi-spice-blend-pack.webp",
+    "description": "জায়ফল, এলাচ, দারচিনি ও স্টার অ্যানিসসহ আস্ত মসলার কম্বো। বিরিয়ানি ও কাচ্চি রান্নার জন্য সাজানো।"
   },
   {
     "id": 9101,
@@ -102,7 +108,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/chili-powder-pack.webp",
-    "image2": "/images/products/basic-spices/chili-powder-pack.webp"
+    "image2": "/images/products/basic-spices/chili-powder-pack.webp",
+    "description": "শুকনা লাল মরিচ থেকে তৈরি মরিচ গুঁড়া। তরকারি, ভুনা, ভর্তা ও কাবাবে ঝাল আর লাল রঙ আনতে ব্যবহার করুন।"
   },
   {
     "id": 9102,
@@ -117,7 +124,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/turmeric-powder-pack.webp",
-    "image2": "/images/products/basic-spices/turmeric-powder-pack.webp"
+    "image2": "/images/products/basic-spices/turmeric-powder-pack.webp",
+    "description": "হলুদ থেকে তৈরি মিহি গুঁড়া। মাছ, মাংস, ডাল ও সবজির তরকারিতে স্বাভাবিক সোনালি রঙ আর মাটির মতো হালকা ঘ্রাণ দেয়।"
   },
   {
     "id": 9103,
@@ -132,7 +140,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/coriander-powder-pack.webp",
-    "image2": "/images/products/basic-spices/coriander-powder-pack.webp"
+    "image2": "/images/products/basic-spices/coriander-powder-pack.webp",
+    "description": "আস্ত ধনিয়া গুঁড়া করে তৈরি। ঝোল ঘন করতে আর তরকারি, মাংস ও ডালে মিষ্টি-ঝাঁঝালো ঘ্রাণ আনতে কাজে লাগে।"
   },
   {
     "id": 9104,
@@ -147,7 +156,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/shahi-mezbani-masala-pack.webp",
-    "image2": "/images/products/basic-spices/shahi-mezbani-masala-pack.webp"
+    "image2": "/images/products/basic-spices/shahi-mezbani-masala-pack.webp",
+    "description": "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি মাংস রান্নার জন্য মিশ্র মসলা। গরুর মাংসে মেজবানের গাঢ় রঙ আর ঝাঁঝালো স্বাদ আনতে ব্যবহার করুন।"
   },
   {
     "id": 9201,
@@ -162,7 +172,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/garlic-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/garlic-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/garlic-powder-pack.webp",
+    "description": "রসুন শুকিয়ে তৈরি গুঁড়া। বাটা রসুনের বদলে তরকারি, ম্যারিনেশন, স্যুপ ও ভাজাভুজিতে সরাসরি ব্যবহার করুন।"
   },
   {
     "id": 9202,
@@ -177,7 +188,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/ginger-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/ginger-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/ginger-powder-pack.webp",
+    "description": "আদা শুকিয়ে তৈরি গুঁড়া। আদা বাটার বিকল্প হিসেবে মাংস, চা ও বেকিংয়ে ব্যবহার করা যায়।"
   },
   {
     "id": 9203,
@@ -192,7 +204,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/green-chili-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/green-chili-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/green-chili-powder-pack.webp",
+    "description": "কাঁচা মরিচ শুকিয়ে তৈরি গুঁড়া। হালকা রঙ রেখে তরকারি, ভর্তা ও সালাদে কাঁচা মরিচের ঝাল আনতে কাজে লাগে।"
   },
   {
     "id": 9204,
@@ -207,7 +220,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/onion-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/onion-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/onion-powder-pack.webp",
+    "description": "পেঁয়াজ শুকিয়ে তৈরি গুঁড়া। কাটা-বাটার ঝামেলা ছাড়াই ঝোল, কাবাব, ম্যারিনেশন ও স্যুপে পেঁয়াজের স্বাদ দেয়।"
   },
   {
     "id": 9301,
@@ -222,7 +236,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/fresh-broccoli-pack.webp",
-    "image2": "/images/products/ready-to-cook/fresh-broccoli-pack.webp"
+    "image2": "/images/products/ready-to-cook/fresh-broccoli-pack.webp",
+    "description": "ধুয়ে ফুল আলাদা করে কাটা ব্রকলি। প্যাক খুলে সরাসরি ভাজি, স্যুপ, পাস্তা বা স্টার-ফ্রাইয়ে দিন।"
   },
   {
     "id": 9302,
@@ -237,7 +252,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/diced-carrot-cubes-pack.webp",
-    "image2": "/images/products/ready-to-cook/diced-carrot-cubes-pack.webp"
+    "image2": "/images/products/ready-to-cook/diced-carrot-cubes-pack.webp",
+    "description": "কিউব ও লম্বা করে কাটা গাজর। খিচুড়ি, ফ্রাইড রাইস, নুডলস, স্যুপ ও সালাদের জন্য তৈরি।"
   },
   {
     "id": 9303,
@@ -252,7 +268,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/cashew-cut-mix-pack.webp",
-    "image2": "/images/products/ready-to-cook/cashew-cut-mix-pack.webp"
+    "image2": "/images/products/ready-to-cook/cashew-cut-mix-pack.webp",
+    "description": "ব্রকলি, গাজর, বেবি কর্ন, ক্যাপসিকাম ও মাশরুমের কাটা মিক্স। চাইনিজ সবজি, নুডলস ও স্টার-ফ্রাইয়ের জন্য।"
   },
   {
     "id": 9304,
@@ -267,7 +284,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/curry-mix-veg-pack.webp",
-    "image2": "/images/products/ready-to-cook/curry-mix-veg-pack.webp"
+    "image2": "/images/products/ready-to-cook/curry-mix-veg-pack.webp",
+    "description": "আলু, ফুলকপি, পেঁপে ও পটলসহ দেশি সবজির কাটা মিক্স। নিরামিষ, লাবড়া কিংবা মাছের ঝোলে সরাসরি ব্যবহার করুন।"
   },
   {
     "id": 9305,
@@ -282,7 +300,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/diced-bottle-gourd-pack.webp",
-    "image2": "/images/products/ready-to-cook/diced-bottle-gourd-pack.webp"
+    "image2": "/images/products/ready-to-cook/diced-bottle-gourd-pack.webp",
+    "description": "পরিষ্কার করে কাটা কচুর লতি। খোসা ছাড়ানোর ঝামেলা ছাড়াই চিংড়ি বা শুঁটকি দিয়ে রান্না করুন।"
   },
   {
     "id": 9306,
@@ -297,7 +316,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/mixed-nut-pack-pack.webp",
-    "image2": "/images/products/ready-to-cook/mixed-nut-pack-pack.webp"
+    "image2": "/images/products/ready-to-cook/mixed-nut-pack-pack.webp",
+    "description": "মিষ্টি ভুট্টা, মটরশুঁটি, গাজর ও বাঁধাকপি কুচির মিক্স। স্যুপ, ফ্রাইড রাইস ও নুডলসের জন্য।"
   },
   {
     "id": 9401,
@@ -312,7 +332,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/beetroot-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/beetroot-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/beetroot-powder-pack.webp",
+    "description": "বিটরুট শুকিয়ে তৈরি গুঁড়া। স্মুদি, জুস, রুটি, কেক ও ডেজার্টে বিটের স্বাদ আর স্বাভাবিক লাল রঙ আনে।"
   },
   {
     "id": 9402,
@@ -327,7 +348,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/moringa-leaf-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/moringa-leaf-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/moringa-leaf-powder-pack.webp",
+    "description": "সজিনা পাতা শুকিয়ে তৈরি মরিঙ্গা পাউডার। পানি, স্মুদি, স্যুপ, ডাল কিংবা ভর্তায় মিশিয়ে খাওয়া যায়।"
   },
   {
     "id": 9403,
@@ -342,7 +364,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/rosella-tea-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/rosella-tea-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/rosella-tea-powder-pack.webp",
+    "description": "রোজেলা বা চুকাই ফুল থেকে তৈরি চায়ের পাউডার। গরম চা কিংবা ঠান্ডা শরবতে টক স্বাদ আর লাল রঙ দেয়।"
   },
   {
     "id": 9105,
@@ -357,7 +380,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/cumin-powder-pack.webp",
-    "image2": "/images/products/basic-spices/cumin-powder-pack.webp"
+    "image2": "/images/products/basic-spices/cumin-powder-pack.webp",
+    "description": "জিরা গুঁড়া করে তৈরি। মাংস, ডাল, সবজি, বোরহানি ও চটপটিতে পরিচিত জিরার ঘ্রাণ দেয়।"
   },
   {
     "id": 9106,
@@ -372,7 +396,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/garam-masala-powder-pack.webp",
-    "image2": "/images/products/basic-spices/garam-masala-powder-pack.webp"
+    "image2": "/images/products/basic-spices/garam-masala-powder-pack.webp",
+    "description": "গরম মসলার মিহি গুঁড়া। রান্নার শেষ দিকে অল্প ছিটিয়ে দিলে মাংস, কোরমা ও রেজালায় ঘ্রাণ ফোটে।"
   },
   {
     "id": 9107,
@@ -387,7 +412,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/chicken-masala-pack.webp",
-    "image2": "/images/products/basic-spices/chicken-masala-pack.webp"
+    "image2": "/images/products/basic-spices/chicken-masala-pack.webp",
+    "description": "মুরগির মাংস রান্নার জন্য মিশ্র মসলা। ঝোল, ভুনা কিংবা রোস্ট, আলাদা করে অনেক মসলা মাপার ঝামেলা কমায়।"
   },
   {
     "id": 9108,
@@ -402,7 +428,8 @@
     "reviews": 0,
     "category": "basic-spices",
     "image": "/images/products/basic-spices/biryani-masala-pack.webp",
-    "image2": "/images/products/basic-spices/biryani-masala-pack.webp"
+    "image2": "/images/products/basic-spices/biryani-masala-pack.webp",
+    "description": "বিরিয়ানি রান্নার জন্য মিশ্র মসলা। খাসি, গরু বা মুরগির বিরিয়ানি ও তেহারিতে ব্যবহার করা যায়।"
   },
   {
     "id": 9007,
@@ -417,7 +444,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/cumin-seeds-pack.webp",
-    "image2": "/images/products/whole-spices/cumin-seeds-pack.webp"
+    "image2": "/images/products/whole-spices/cumin-seeds-pack.webp",
+    "description": "আস্ত জিরা। ডাল ও সবজির ফোড়নে দিন, অথবা টেলে গুঁড়া করে চটপটি, বোরহানি ও ভর্তায় ব্যবহার করুন।"
   },
   {
     "id": 9008,
@@ -432,7 +460,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/coriander-seeds-pack.webp",
-    "image2": "/images/products/whole-spices/coriander-seeds-pack.webp"
+    "image2": "/images/products/whole-spices/coriander-seeds-pack.webp",
+    "description": "আস্ত ধনিয়া। টেলে গুঁড়া করলে তাজা ঘ্রাণ পাওয়া যায়, আচার ও মসলার মিশ্রণেও ব্যবহার হয়।"
   },
   {
     "id": 9009,
@@ -447,7 +476,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/dried-red-chilies-pack.webp",
-    "image2": "/images/products/whole-spices/dried-red-chilies-pack.webp"
+    "image2": "/images/products/whole-spices/dried-red-chilies-pack.webp",
+    "description": "আস্ত শুকনা লাল মরিচ। ডালের ফোড়ন, শুকনা মরিচের ভর্তা ও আচারে ব্যবহার করুন, কিংবা গুঁড়া করে নিন।"
   },
   {
     "id": 9010,
@@ -462,7 +492,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/bay-leaves-pack.webp",
-    "image2": "/images/products/whole-spices/bay-leaves-pack.webp"
+    "image2": "/images/products/whole-spices/bay-leaves-pack.webp",
+    "description": "শুকনা তেজপাতা। পোলাও, বিরিয়ানি, মাংস ও পায়েসে হালকা সুবাসের জন্য রান্নার শুরুতে দিন।"
   },
   {
     "id": 9011,
@@ -477,7 +508,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/star-anise-pack.webp",
-    "image2": "/images/products/whole-spices/star-anise-pack.webp"
+    "image2": "/images/products/whole-spices/star-anise-pack.webp",
+    "description": "আস্ত স্টার অ্যানিস, তারার মতো দেখতে মিষ্টি ঘ্রাণের মসলা। বিরিয়ানি, নিহারি, স্যুপ ও চায়ে ব্যবহার করা যায়।"
   },
   {
     "id": 9012,
@@ -492,7 +524,8 @@
     "reviews": 0,
     "category": "whole-spices-aromatics",
     "image": "/images/products/whole-spices/black-mustard-seeds-pack.webp",
-    "image2": "/images/products/whole-spices/black-mustard-seeds-pack.webp"
+    "image2": "/images/products/whole-spices/black-mustard-seeds-pack.webp",
+    "description": "আস্ত কালো সরিষা। ফোড়ন, আচার ও সরিষা বাটার জন্য, বিশেষ করে সরিষা ইলিশ রান্নায়।"
   },
   {
     "id": 9205,
@@ -507,7 +540,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/tomato-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/tomato-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/tomato-powder-pack.webp",
+    "description": "টমেটো শুকিয়ে তৈরি গুঁড়া। তরকারি, স্যুপ, সস ও নুডলসে টক-মিষ্টি স্বাদ আর লাল রঙ আনতে ব্যবহার করুন।"
   },
   {
     "id": 9206,
@@ -522,7 +556,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/mint-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/mint-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/mint-powder-pack.webp",
+    "description": "পুদিনা পাতা শুকিয়ে তৈরি গুঁড়া। বোরহানি, রায়তা, চাটনি ও শরবতে পুদিনার ঘ্রাণ দেয়।"
   },
   {
     "id": 9207,
@@ -537,7 +572,8 @@
     "reviews": 0,
     "category": "aromatics-powder",
     "image": "/images/products/aromatics-and-herbs/coriander-leaf-powder-pack.webp",
-    "image2": "/images/products/aromatics-and-herbs/coriander-leaf-powder-pack.webp"
+    "image2": "/images/products/aromatics-and-herbs/coriander-leaf-powder-pack.webp",
+    "description": "ধনেপাতা শুকিয়ে তৈরি গুঁড়া। তাজা ধনেপাতা হাতের কাছে না থাকলে তরকারি, ভর্তা ও চাটনিতে ব্যবহার করুন।"
   },
   {
     "id": 9307,
@@ -552,7 +588,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/bottle-gourd-cut-pack.webp",
-    "image2": "/images/products/ready-to-cook/bottle-gourd-cut-pack.webp"
+    "image2": "/images/products/ready-to-cook/bottle-gourd-cut-pack.webp",
+    "description": "পরিষ্কার করে কাটা লাউ। চিংড়ি দিয়ে লাউ, লাউ ডাল কিংবা ভাজির জন্য তৈরি।"
   },
   {
     "id": 9308,
@@ -567,7 +604,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/green-peas-pack.webp",
-    "image2": "/images/products/ready-to-cook/green-peas-pack.webp"
+    "image2": "/images/products/ready-to-cook/green-peas-pack.webp",
+    "description": "ছাড়ানো মটরশুঁটি। পোলাও, খিচুড়ি, সবজি, স্যুপ ও চপে ব্যবহার করুন।"
   },
   {
     "id": 9309,
@@ -582,7 +620,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/sweet-corn-pack.webp",
-    "image2": "/images/products/ready-to-cook/sweet-corn-pack.webp"
+    "image2": "/images/products/ready-to-cook/sweet-corn-pack.webp",
+    "description": "ছাড়ানো মিষ্টি ভুট্টার দানা। কর্ন স্যুপ, সালাদ, পাস্তা ও ফ্রাইড রাইসের জন্য।"
   },
   {
     "id": 9310,
@@ -597,7 +636,8 @@
     "reviews": 0,
     "category": "ready-to-cook",
     "image": "/images/products/ready-to-cook/long-beans-cut-pack.webp",
-    "image2": "/images/products/ready-to-cook/long-beans-cut-pack.webp"
+    "image2": "/images/products/ready-to-cook/long-beans-cut-pack.webp",
+    "description": "ধুয়ে সমান মাপে কাটা বরবটি। ভাজি, ভর্তা ও মিক্সড সবজিতে সরাসরি ব্যবহার করুন।"
   },
   {
     "id": 9601,
@@ -612,7 +652,8 @@
     "reviews": 0,
     "category": "ready-to-cook-fish",
     "image": "/images/products/ready-to-cook-fish/rui-fish-cut-pack.webp",
-    "image2": "/images/products/ready-to-cook-fish/rui-fish-cut-pack.webp"
+    "image2": "/images/products/ready-to-cook-fish/rui-fish-cut-pack.webp",
+    "description": "পরিষ্কার করে টুকরা করা রুই মাছ। ঝোল, ভুনা, দোপেঁয়াজা ও ভাজার জন্য তৈরি।"
   },
   {
     "id": 9602,
@@ -627,7 +668,8 @@
     "reviews": 0,
     "category": "ready-to-cook-fish",
     "image": "/images/products/ready-to-cook-fish/katla-fish-cut-pack.webp",
-    "image2": "/images/products/ready-to-cook-fish/katla-fish-cut-pack.webp"
+    "image2": "/images/products/ready-to-cook-fish/katla-fish-cut-pack.webp",
+    "description": "পরিষ্কার করে টুকরা করা কাতলা মাছ। ঝোল, কালিয়া ও মাথা দিয়ে মুড়িঘন্টের জন্য জনপ্রিয় মাছ।"
   },
   {
     "id": 9603,
@@ -642,7 +684,8 @@
     "reviews": 0,
     "category": "ready-to-cook-fish",
     "image": "/images/products/ready-to-cook-fish/hilsa-fish-cut-pack.webp",
-    "image2": "/images/products/ready-to-cook-fish/hilsa-fish-cut-pack.webp"
+    "image2": "/images/products/ready-to-cook-fish/hilsa-fish-cut-pack.webp",
+    "description": "পরিষ্কার করে টুকরা করা ইলিশ মাছ। সরিষা ইলিশ, ভাপা ইলিশ, ভাজা ও ঝোলের জন্য।"
   },
   {
     "id": 9604,
@@ -657,7 +700,8 @@
     "reviews": 0,
     "category": "ready-to-cook-fish",
     "image": "/images/products/ready-to-cook-fish/tilapia-fish-cut-pack.webp",
-    "image2": "/images/products/ready-to-cook-fish/tilapia-fish-cut-pack.webp"
+    "image2": "/images/products/ready-to-cook-fish/tilapia-fish-cut-pack.webp",
+    "description": "পরিষ্কার করে কাটা তেলাপিয়া মাছ। কাঁটা কম, তাই ভাজা, দোপেঁয়াজা ও গ্রিলে সুবিধাজনক।"
   },
   {
     "id": 9605,
@@ -672,7 +716,8 @@
     "reviews": 0,
     "category": "ready-to-cook-fish",
     "image": "/images/products/ready-to-cook-fish/shrimp-cleaned-pack.webp",
-    "image2": "/images/products/ready-to-cook-fish/shrimp-cleaned-pack.webp"
+    "image2": "/images/products/ready-to-cook-fish/shrimp-cleaned-pack.webp",
+    "description": "পরিষ্কার করা চিংড়ি। মালাইকারি, ভুনা, লাউ চিংড়ি, ফ্রাইড রাইস ও নুডলসের জন্য তৈরি।"
   },
   {
     "id": 9404,
@@ -687,7 +732,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/amla-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/amla-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/amla-powder-pack.webp",
+    "description": "আমলকী শুকিয়ে তৈরি গুঁড়া। পানি, শরবত বা চাটনিতে মিশিয়ে টক-কষা স্বাদ উপভোগ করুন।"
   },
   {
     "id": 9405,
@@ -702,7 +748,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/tulsi-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/tulsi-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/tulsi-powder-pack.webp",
+    "description": "তুলসী পাতা শুকিয়ে তৈরি গুঁড়া। ভেষজ চা ও গরম পানীয়তে তুলসীর ঘ্রাণের জন্য ব্যবহার করা হয়।"
   },
   {
     "id": 9406,
@@ -717,7 +764,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/ashwagandha-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/ashwagandha-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/ashwagandha-powder-pack.webp",
+    "description": "অশ্বগন্ধার মূল থেকে তৈরি গুঁড়া। গর্ভবতী হলে, কোনো রোগ থাকলে বা ওষুধ চললে খাওয়ার আগে চিকিৎসকের পরামর্শ নিন।"
   },
   {
     "id": 9407,
@@ -732,7 +780,8 @@
     "reviews": 0,
     "category": "wellness-drinks",
     "image": "/images/products/wellness-and-drinks/neem-leaf-powder-pack.webp",
-    "image2": "/images/products/wellness-and-drinks/neem-leaf-powder-pack.webp"
+    "image2": "/images/products/wellness-and-drinks/neem-leaf-powder-pack.webp",
+    "description": "নিম পাতা শুকিয়ে তৈরি তেতো স্বাদের গুঁড়া। খাওয়ার জন্য ব্যবহার করতে চাইলে আগে চিকিৎসকের পরামর্শ নিন।"
   },
   {
     "id": 9502,
@@ -747,7 +796,8 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/almonds-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/almonds-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/almonds-pack.webp",
+    "description": "আস্ত কাঠবাদাম। নাশতা, পায়েস, সেমাই, পোলাও ও বেকিংয়ে ব্যবহার করুন।"
   },
   {
     "id": 9503,
@@ -762,7 +812,8 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/cashew-nuts-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/cashew-nuts-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/cashew-nuts-pack.webp",
+    "description": "আস্ত কাজু বাদাম। নাশতায় সরাসরি, অথবা কোরমা, পোলাও, ফিরনি ও কাজু চিকেনে ব্যবহার করুন।"
   },
   {
     "id": 9504,
@@ -777,7 +828,8 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/pistachios-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/pistachios-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/pistachios-pack.webp",
+    "description": "খোসাসহ পেস্তা বাদাম। নাশতার জন্য, আর কুচি করে ফিরনি, হালুয়া ও ডেজার্ট সাজাতে।"
   },
   {
     "id": 9505,
@@ -792,7 +844,8 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/peanuts-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/peanuts-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/peanuts-pack.webp",
+    "description": "চিনাবাদাম। নাশতা, মুড়ি মাখা, চাটনি ও বাদাম ভর্তার জন্য।"
   },
   {
     "id": 9506,
@@ -807,7 +860,8 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/raisins-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/raisins-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/raisins-pack.webp",
+    "description": "মিষ্টি কিশমিশ। পায়েস, সেমাই, পোলাও, কেক ও নাশতায় ব্যবহার করুন।"
   },
   {
     "id": 9507,
@@ -822,7 +876,8 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/dates-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/dates-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/dates-pack.webp",
+    "description": "শুকনো ফল হিসেবে খেজুর। ইফতার, নাশতা, স্মুদি ও ডেজার্টে প্রাকৃতিক মিষ্টি স্বাদ দেয়।"
   },
   {
     "id": 9508,
@@ -837,6 +892,7 @@
     "reviews": 0,
     "category": "dry-food",
     "image": "/images/products/dry-food-and-nuts/mixed-nuts-pack.webp",
-    "image2": "/images/products/dry-food-and-nuts/mixed-nuts-pack.webp"
+    "image2": "/images/products/dry-food-and-nuts/mixed-nuts-pack.webp",
+    "description": "কাঠবাদাম, কাজু, পেস্তা ও কিশমিশের মিক্স। অফিস, ভ্রমণ কিংবা অতিথি আপ্যায়নের নাশতা।"
   }
 ]
